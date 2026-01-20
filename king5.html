@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Proposal 💍</title>
+    <link rel="stylesheet" href="king5.css">
+</head>
+<body>
+
+   <audio id="bgMusic" src="./music.mp3"loop></audio>
+
+<!-- Overlay for user click -->
+<div id="clickStart" style="
+    position:fixed;
+    top:0;left:0;width:100%;height:100%;
+    background:rgba(0,0,0,0.3);
+    z-index:30;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:24px;
+    cursor:pointer;
+">
+Click anywhere to start music 🎵💖
+</div>
+
+
+
+    <!-- Floating Elements -->
+    <div class="hearts-container"></div>
+    <div class="petals-container"></div>
+    <div class="ring">💍</div>
+
+    <div class="card">
+        <div class="heart-main">❤️</div>
+        <h1>Hey, You!</h1>
+        <p>
+            Every moment with you feels magical ✨<br>
+            Will you be mine forever? 💕
+        </p>
+
+        <div class="buttons">
+            <button id="yesBtn">Yes 💍</button>
+            <button id="noBtn">No 🙈</button>
+        </div>
+    </div>
+
+    <script src="king5.js"></script>
+</body>
+</html>
